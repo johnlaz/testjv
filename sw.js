@@ -4,7 +4,7 @@
  * Bump CACHE_NAME when deploying new releases.
  */
 
-const CACHE_NAME = 'jvox-landing-v1';
+const CACHE_NAME = 'jvox-landing-v2';
 
 const PRECACHE_URLS = [
   './',
